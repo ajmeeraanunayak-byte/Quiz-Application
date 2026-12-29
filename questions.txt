@@ -1,0 +1,333 @@
+# subject|question|correct answer|wrong|wrong|wrong|explanation
+Java|Which keyword is used to inherit a class?|extends|implements|inherits|super|A class uses extends to inherit another class.
+Java|Which collection does not allow duplicates?|HashSet|ArrayList|LinkedList|Vector|A Set holds only unique elements.
+Java|What is the default value of an int field?|0|1|null|-1|Numeric fields start at zero.
+Java|Which method is the entry point of a Java program?|main|start|run|init|The JVM launches the program from main.
+Java|Which of these is not a primitive type?|String|int|char|boolean|String is a class.
+Java|Which keyword stops a method from being overridden?|final|static|const|private final class|A final method cannot be overridden.
+Java|Which block runs whether or not an exception occurs?|finally|catch|throw|final|finally is used for cleanup.
+Java|Which operator creates an object?|new|create|malloc|this|new allocates memory and calls a constructor.
+Java|Which interface stores key-value pairs?|Map|List|Set|Queue|A Map links each unique key to a value.
+Java|Which package is imported automatically?|java.lang|java.util|java.io|java.net|java.lang holds core classes such as String.
+Python|Which type is immutable?|tuple|list|dict|set|A tuple cannot be changed after creation.
+Python|Which keyword defines a function?|def|func|function|lambda def|Functions start with def.
+Python|What does len([1,2,3]) return?|3|2|4|6|len counts the items.
+Python|What is the output of 7 // 2?|3|3.5|4|1|// is floor division.
+Python|Which symbol starts a comment?|#|//|/*|--|Python comments begin with #.
+Python|Which method adds an item to the end of a list?|append()|add()|push()|insert_end()|append adds one item at the end.
+Python|What is the type of 3.0?|float|int|str|complex|A number with a decimal point is a float.
+Python|Which keyword handles an exception?|except|catch|rescue|handle|Python uses try and except.
+Python|What does range(3) produce?|0, 1, 2|1, 2, 3|0, 1, 2, 3|3, 2, 1|range starts at 0 and excludes the end.
+Python|Which brackets create a dictionary?|{ }|[ ]|( )|< >|Dictionaries use curly braces.
+DBMS|What uniquely identifies a row?|Primary key|Foreign key|Index name|View|A primary key is unique and not null.
+DBMS|Which command reads data?|SELECT|UPDATE|INSERT|DROP|SELECT queries rows.
+DBMS|What links one table to another?|Foreign key|Check constraint|Trigger|Cursor|A foreign key refers to a key in another table.
+DBMS|What does the A in ACID stand for?|Atomicity|Availability|Accuracy|Access|A transaction happens fully or not at all.
+DBMS|Which normal form removes repeating groups?|1NF|2NF|3NF|BCNF|1NF requires atomic values.
+DBMS|Which clause filters groups?|HAVING|WHERE|ORDER BY|DISTINCT|HAVING applies after GROUP BY.
+DBMS|Which command removes a whole table?|DROP|DELETE|TRUNCATE|REMOVE|DROP removes both data and structure.
+DBMS|Which command saves a transaction?|COMMIT|ROLLBACK|GRANT|SAVEPOINT|COMMIT makes changes permanent.
+DBMS|Which join returns only matching rows?|INNER JOIN|LEFT JOIN|RIGHT JOIN|FULL JOIN|An inner join keeps matches from both tables.
+DBMS|Which is a DDL command?|CREATE|INSERT|UPDATE|SELECT|DDL defines database structure.
+Networks|How many layers does the OSI model have?|7|4|5|6|OSI runs from Physical to Application.
+Networks|Which protocol is connectionless?|UDP|TCP|FTP|HTTP|UDP sends without setting up a connection.
+Networks|What translates domain names to IP addresses?|DNS|DHCP|ARP|SMTP|DNS resolves names.
+Networks|How many bits are in an IPv4 address?|32|64|128|16|IPv4 has four 8-bit parts.
+Networks|Which port does HTTPS use by default?|443|80|21|25|HTTPS uses 443; HTTP uses 80.
+Networks|Which device forwards packets between networks?|Router|Hub|Repeater|Switch at layer 2|Routers use IP addresses.
+Networks|Which protocol assigns IP addresses automatically?|DHCP|DNS|ICMP|SNMP|DHCP leases addresses to hosts.
+Networks|Which layer handles routing?|Network|Transport|Session|Physical|Routing is a Network layer job.
+OS|What is the core of an operating system?|Kernel|Shell|Compiler|BIOS|The kernel manages hardware and resources.
+OS|Which scheduling uses a time quantum?|Round Robin|FCFS|SJF|Priority|Each process gets a fixed time slice.
+OS|Processes waiting forever on each other is called?|Deadlock|Paging|Spooling|Thrashing|Each holds what another needs.
+OS|Which memory is fastest?|CPU registers|RAM|Cache|SSD|Registers are inside the processor.
+OS|What is excessive paging called?|Thrashing|Swapping|Caching|Booting|The system spends its time moving pages.
+OS|What is a program in execution?|Process|File|Driver|Kernel|A running program is a process.
+OS|Which is used for process synchronization?|Semaphore|Compiler|Linker|Loader|Semaphores control access to shared resources.
+OS|Which page replacement removes the oldest page?|FIFO|LRU|Optimal|LFU|First in, first out.
+GK|What is the capital of India?|New Delhi|Mumbai|Kolkata|Chennai|New Delhi is the seat of government.
+GK|What is the capital of Telangana?|Hyderabad|Warangal|Amaravati|Nizamabad|Hyderabad is the state capital.
+GK|Which planet is called the Red Planet?|Mars|Venus|Jupiter|Saturn|Iron oxide makes Mars look red.
+GK|Who wrote the Indian national anthem?|Rabindranath Tagore|Bankim Chandra Chatterjee|Sarojini Naidu|Mahatma Gandhi|Tagore wrote Jana Gana Mana.
+GK|In which year did India become independent?|1947|1950|1942|1930|Independence came on 15 August 1947.
+GK|Which gas do plants absorb?|Carbon dioxide|Oxygen|Nitrogen|Hydrogen|It is used in photosynthesis.
+GK|What is the largest ocean?|Pacific|Atlantic|Indian|Arctic|The Pacific is the largest and deepest.
+GK|How many states are in India?|28|29|27|30|India has 28 states and 8 union territories.
+Java|Which keyword is used to create a subclass?|extends|implements|super|static|extends is used for class inheritance.
+Java|Which method compares two strings by content?|equals()|==|compare()|check()|equals compares string contents.
+Java|Which collection maintains insertion order?|ArrayList|HashSet|TreeSet|HashMap|ArrayList maintains element order.
+Java|Which keyword is used to implement an interface?|implements|extends|interface|abstract|A class uses implements.
+Java|Which exception occurs when dividing by zero in integer arithmetic?|ArithmeticException|IOException|NullPointerException|ClassNotFoundException|Integer division by zero causes ArithmeticException.
+Java|Which loop executes at least once?|do-while|for|while|enhanced for|The condition is checked after the first execution.
+Java|Which class is used to read text input from a user?|Scanner|StringBuilder|ArrayList|FileWriter|Scanner can read keyboard input.
+Java|Which keyword refers to the current object?|this|super|static|new|this refers to the current object.
+
+Python|Which function displays output?|print()|input()|read()|show()|print displays information.
+Python|Which keyword creates a class?|class|def|object|struct|class defines a class.
+Python|Which data type stores key-value pairs?|dict|list|tuple|str|A dictionary stores key-value pairs.
+Python|Which operator checks equality?|==|=|!=|>=|Double equals checks equality.
+Python|Which function converts a value to an integer?|int()|str()|float()|list()|int converts a value to an integer.
+Python|Which keyword is used to create a loop over a sequence?|for|def|class|try|for iterates over a sequence.
+Python|Which method converts text to uppercase?|upper()|lower()|titlecase()|capitalize_all()|upper converts letters to uppercase.
+Python|Which keyword exits a loop?|break|continue|pass|return|break terminates the loop.
+
+DBMS|What does DBMS stand for?|Database Management System|Data Backup Management System|Digital Base Management Service|Database Memory System|DBMS manages databases.
+DBMS|Which command adds new records to a table?|INSERT|SELECT|DROP|ALTER|INSERT adds rows.
+DBMS|Which command modifies existing records?|UPDATE|CREATE|SELECT|GRANT|UPDATE changes existing rows.
+DBMS|Which SQL clause sorts query results?|ORDER BY|GROUP BY|WHERE|HAVING|ORDER BY sorts rows.
+DBMS|Which key can contain duplicate values?|Foreign key|Primary key|Candidate key|Unique key|A foreign key may repeat.
+DBMS|What does SQL stand for?|Structured Query Language|Simple Question Language|System Query Logic|Standard Quick Language|SQL is used to manage relational databases.
+DBMS|Which command removes selected rows?|DELETE|CREATE|ALTER|GRANT|DELETE removes records.
+DBMS|Which normal form removes partial dependency?|2NF|1NF|3NF|4NF|Second normal form removes partial dependency.
+
+Networks|What does LAN stand for?|Local Area Network|Large Access Network|Long Area Node|Linked Application Network|LAN connects devices in a limited area.
+Networks|Which protocol is used to send email?|SMTP|FTP|DNS|DHCP|SMTP sends email.
+Networks|What does HTTP stand for?|Hypertext Transfer Protocol|High Text Transfer Program|Hyper Transfer Process|Host Transfer Protocol|HTTP transfers web resources.
+Networks|Which address identifies a device on a network?|IP address|Email address|Website title|File name|IP identifies a network interface.
+Networks|Which device connects devices within a LAN?|Switch|Modem only|Printer|Scanner|A switch connects devices in a LAN.
+Networks|How many bits are in an IPv6 address?|128|32|64|16|IPv6 addresses contain 128 bits.
+Networks|Which protocol is commonly used to transfer files?|FTP|SMTP|DNS|ARP|FTP is a file transfer protocol.
+Networks|What does URL stand for?|Uniform Resource Locator|Universal Record Link|Unified Routing Line|User Reference Location|A URL identifies a web resource.
+
+OS|What does CPU stand for?|Central Processing Unit|Computer Power Unit|Central Program Utility|Control Processing User|CPU executes instructions.
+OS|Which scheduling algorithm serves processes in arrival order?|FCFS|Round Robin|SJF|Priority|FCFS means First Come First Served.
+OS|What is virtual memory?|Memory using disk space as an extension of RAM|Only CPU cache|A type of processor|A storage device only|Virtual memory extends available memory.
+OS|Which condition occurs when processes wait indefinitely for resources?|Deadlock|Compilation|Booting|Formatting|Deadlock prevents progress.
+OS|What is a thread?|Smallest unit of CPU execution within a process|A storage folder|A hardware cable|A type of file|Threads execute within a process.
+OS|Which memory is volatile?|RAM|ROM|DVD|Hard disk|RAM loses its contents without power.
+OS|What is booting?|Starting the computer and loading the operating system|Deleting files|Installing a printer|Closing an application|Booting starts the operating system.
+OS|Which technique divides memory into fixed-size blocks?|Paging|Sorting|Spooling|Compiling|Paging divides memory into pages and frames.
+
+GK|Which is the national animal of India?|Bengal Tiger|Lion|Elephant|Leopard|The Bengal tiger is India's national animal.
+GK|Which is the national flower of India?|Lotus|Rose|Sunflower|Jasmine|Lotus is India's national flower.
+GK|Who is known as the Father of the Indian Constitution?|B. R. Ambedkar|Mahatma Gandhi|Jawaharlal Nehru|Sardar Patel|Ambedkar chaired the Drafting Committee.
+GK|Which is the largest continent?|Asia|Africa|Europe|Australia|Asia is the largest continent.
+GK|Which planet is closest to the Sun?|Mercury|Venus|Earth|Mars|Mercury is nearest to the Sun.
+GK|What is the currency of Japan?|Yen|Won|Dollar|Euro|Japan uses the yen.
+GK|Which is the longest river in India?|Ganga|Yamuna|Godavari|Krishna|The Ganga is commonly identified as India's longest river.
+GK|Where is the headquarters of the United Nations?|New York|London|Paris|Tokyo|The UN headquarters is in New York.
+
+Mathematics|What is 5 squared?|25|10|15|20|5 multiplied by 5 is 25.
+Mathematics|What is 12 multiplied by 8?|96|86|88|98|12 times 8 equals 96.
+Mathematics|Square root of 144?|12|10|14|16|12 multiplied by 12 is 144.
+Physics|SI unit of force?|Newton|Joule|Watt|Pascal|Force is measured in Newtons.
+Physics|SI unit of energy?|Joule|Newton|Watt|Ampere|Energy is measured in Joules.
+Physics|Which instrument measures current?|Ammeter|Voltmeter|Thermometer|Barometer|An ammeter measures current.
+Chemistry|Chemical symbol of oxygen?|O|Ox|Og|On|O is the symbol of oxygen.
+Chemistry|Chemical formula of water?|H2O|CO2|NaCl|O2|Water contains hydrogen and oxygen.
+Chemistry|Atomic number of carbon?|6|8|12|14|Carbon has six protons.
+English|Plural of child?|Children|Childs|Childes|Childrens|Children is the plural form.
+English|Synonym of happy?|Joyful|Angry|Sad|Tired|Joyful means happy.
+English|Past tense of go?|Went|Gone|Going|Goed|Went is the simple past tense.
+History|First Prime Minister of India?|Jawaharlal Nehru|Sardar Patel|Rajendra Prasad|Lal Bahadur Shastri|Nehru was the first Prime Minister.
+History|In which year did Dandi March take place?|1930|1920|1942|1947|Gandhi led the Dandi March in 1930.
+History|Who founded the Mughal Empire?|Babur|Akbar|Shah Jahan|Aurangzeb|Babur founded it in 1526.
+Geography|Largest hot desert in the world?|Sahara|Gobi|Thar|Kalahari|Sahara is the largest hot desert.
+Geography|Highest mountain in the world?|Mount Everest|K2|Kilimanjaro|Kanchenjunga|Everest is the highest above sea level.
+Geography|Largest country by area?|Russia|Canada|China|India|Russia has the largest land area.
+Biology|Basic unit of life?|Cell|Tissue|Organ|Atom|The cell is the basic unit of life.
+Biology|Which organ pumps blood?|Heart|Lungs|Kidney|Brain|The heart pumps blood.
+Biology|Which pigment gives plants green colour?|Chlorophyll|Haemoglobin|Melanin|Keratin|Chlorophyll helps in photosynthesis.
+Current Affairs|Which country hosted G20 Summit in 2023?|India|Japan|Brazil|Italy|India hosted the 2023 G20 Summit.
+Current Affairs|Which mission landed near the Moon in 2023?|Chandrayaan-3|Mangalyaan|Chandrayaan-1|Aditya-L1|Chandrayaan-3 achieved the landing in 2023.
+Current Affairs|Which city hosted 2024 Summer Olympics?|Paris|Tokyo|London|Rome|Paris hosted the 2024 Olympics.
+Mathematics|What is 5 squared?|25|10|15|20|5 multiplied by 5 is 25.
+Mathematics|What is 12 multiplied by 8?|96|86|88|98|12 times 8 equals 96.
+Mathematics|Sum of angles in a triangle?|180 degrees|90 degrees|360 degrees|270 degrees|Triangle angles total 180 degrees.
+Mathematics|Square root of 144?|12|10|14|16|12 multiplied by 12 is 144.
+Mathematics|Approximate value of pi?|3.14|2.14|4.13|3.41|Pi is approximately 3.14.
+
+Physics|SI unit of force?|Newton|Joule|Watt|Pascal|Force is measured in Newtons.
+Physics|Speed of light in vacuum?|3 x 10^8 m/s|3 x 10^6 m/s|300 m/s|3 x 10^5 m/s|Light travels at about 300 million metres per second.
+Physics|Which instrument measures electric current?|Ammeter|Voltmeter|Thermometer|Barometer|An ammeter measures current.
+Physics|SI unit of energy?|Joule|Newton|Watt|Ampere|Energy is measured in Joules.
+Physics|Which law explains action and reaction?|Newton's Third Law|Newton's First Law|Ohm's Law|Hooke's Law|Every action has an equal and opposite reaction.
+
+Chemistry|Chemical symbol of oxygen?|O|Ox|Og|On|O is the symbol of oxygen.
+Chemistry|pH of pure water?|7|1|5|10|Pure water is neutral at about pH 7.
+Chemistry|Chemical formula of water?|H2O|CO2|NaCl|O2|Water contains hydrogen and oxygen.
+Chemistry|Which gas is used in fire extinguishers?|Carbon dioxide|Oxygen|Hydrogen|Nitrogen dioxide|Carbon dioxide helps suppress fires.
+Chemistry|Atomic number of carbon?|6|8|12|14|Carbon has six protons.
+
+English|Plural of child?|Children|Childs|Childes|Childrens|Children is the plural form.
+English|Synonym of happy?|Joyful|Angry|Sad|Tired|Joyful means happy.
+English|Which is a noun?|Beautiful|Quickly|Teacher|Run|Teacher is a naming word.
+English|Past tense of go?|Went|Gone|Going|Goed|Went is the simple past tense.
+English|Which article is used before apple?|An|A|The only|No article|An is used before a vowel sound.
+
+History|First Prime Minister of India?|Jawaharlal Nehru|Sardar Patel|Rajendra Prasad|Lal Bahadur Shastri|Nehru was the first Prime Minister.
+History|Who was called Iron Man of India?|Sardar Vallabhbhai Patel|Subhas Chandra Bose|Bhagat Singh|Bal Gangadhar Tilak|Patel was called the Iron Man of India.
+History|In which year did Dandi March take place?|1930|1920|1942|1947|Gandhi led the Dandi March in 1930.
+History|Who founded the Mughal Empire in India?|Babur|Akbar|Shah Jahan|Aurangzeb|Babur founded it in 1526.
+History|Who gave the slogan Do or Die?|Mahatma Gandhi|Jawaharlal Nehru|Subhas Chandra Bose|Bhagat Singh|Gandhi gave this slogan in 1942.
+
+Geography|Largest hot desert in the world?|Sahara|Gobi|Thar|Kalahari|Sahara is the largest hot desert.
+Geography|Highest mountain in the world?|Mount Everest|K2|Kilimanjaro|Kanchenjunga|Everest is the highest above sea level.
+Geography|Which ocean lies between Africa and Australia?|Indian Ocean|Atlantic Ocean|Arctic Ocean|Pacific Ocean|The Indian Ocean lies between these regions.
+Geography|Which line divides Earth into two hemispheres?|Equator|Tropic of Cancer|Prime Meridian|Arctic Circle|The Equator divides Earth into Northern and Southern Hemispheres.
+Geography|Largest country by area?|Russia|Canada|China|India|Russia has the largest land area.
+
+Biology|Basic unit of life?|Cell|Tissue|Organ|Atom|The cell is the basic unit of life.
+Biology|Which organ pumps blood?|Heart|Lungs|Kidney|Brain|The heart pumps blood.
+Biology|Which pigment gives plants green colour?|Chlorophyll|Haemoglobin|Melanin|Keratin|Chlorophyll absorbs light for photosynthesis.
+Biology|How many chambers does the human heart have?|4|2|3|5|The human heart has four chambers.
+Biology|Which organ helps us breathe?|Lungs|Liver|Stomach|Kidney|Lungs exchange oxygen and carbon dioxide.
+
+Current Affairs|Which country hosted G20 Summit in 2023?|India|Japan|Brazil|Italy|India hosted the 2023 G20 Summit.
+Current Affairs|Which mission landed near the Moon's south polar region in 2023?|Chandrayaan-3|Mangalyaan|Chandrayaan-1|Aditya-L1|Chandrayaan-3 achieved the landing in 2023.
+Current Affairs|Which city hosted 2024 Summer Olympics?|Paris|Tokyo|London|Rome|Paris hosted the 2024 Olympics.
+Current Affairs|Which country won 2024 ICC Men's T20 World Cup?|India|Australia|England|South Africa|India won the 2024 tournament.
+Current Affairs|What is India's solar observation mission?|Aditya-L1|Chandrayaan-2|Mangalyaan|Gaganyaan|Aditya-L1 studies the Sun.
+Java|Which keyword creates an object?|new|class|void|static|The new keyword creates an object.
+Java|Which method starts a Java program?|main()|start()|run()|init()|The main method is the program entry point.
+Java|Which data type stores true or false?|boolean|int|char|float|Boolean stores true or false.
+Java|Which keyword prevents inheritance?|final|static|public|this|A final class cannot be inherited.
+Java|Which operator checks equality of values?|==|=|!=|++|The double equals operator checks equality.
+Java|Which collection stores unique elements?|HashSet|ArrayList|LinkedList|Vector|HashSet stores unique elements.
+Java|Which block handles exceptions?|catch|tryonly|final|throwonly|The catch block handles exceptions.
+Java|Which keyword refers to the current object?|this|super|static|new|The this keyword refers to the current object.
+Java|Which method returns string length?|length()|size()|count()|getLength()|The length method returns the number of characters.
+Java|Which package contains Scanner?|java.util|java.io|java.net|java.lang|Scanner is available in java.util.
+
+Python|Which symbol starts a comment?|#|//|/*|--|Python comments begin with #.
+Python|Which function finds the length of a list?|len()|size()|countAll()|length()|The len function returns the number of items.
+Python|Which keyword defines a function?|def|function|fun|define|The def keyword defines a function.
+Python|Which data type stores key-value pairs?|Dictionary|List|Tuple|Set|A dictionary stores key-value pairs.
+Python|Which keyword is used for a loop?|for|repeat|iterate|loop|The for keyword creates a loop.
+Python|Which operator performs exponentiation?|**|^|//|%%|The double asterisk operator raises a number to a power.
+Python|Which function converts a value to a string?|str()|int()|float()|bool()|The str function converts a value to a string.
+Python|Which keyword stops a loop?|break|stop|exitloop|end|The break keyword terminates a loop.
+Python|Which value represents no value?|None|Null|Zero|FalseOnly|None represents the absence of a value.
+Python|Which brackets create a list?|[]|{}|()|<>|Square brackets are used to create lists.
+
+DBMS|What does SQL stand for?|Structured Query Language|Simple Query Language|System Question Language|Standard Quick Language|SQL is used to manage relational databases.
+DBMS|Which command creates a table?|CREATE|INSERT|UPDATE|DELETE|CREATE is used to create database objects.
+DBMS|Which command removes a table?|DROP|SELECT|INSERT|ALTER|DROP removes a database object.
+DBMS|Which key uniquely identifies a record?|Primary Key|Foreign Key|Candidate Value|Duplicate Key|A primary key uniquely identifies each row.
+DBMS|Which command retrieves data?|SELECT|UPDATE|DELETE|DROP|SELECT retrieves records from a table.
+DBMS|What is a row in a table called?|Record|Field|Column|Index|A row represents a record.
+DBMS|What is a column also called?|Attribute|Record|Tuple|Table|A column represents an attribute.
+DBMS|Which clause filters records?|WHERE|ORDER BY|GROUP BY|JOIN|WHERE applies a condition to records.
+DBMS|Which command adds a new record?|INSERT|UPDATE|DELETE|DROP|INSERT adds rows to a table.
+DBMS|What does DBMS manage?|Database|Operating System|Compiler|Network Cable|DBMS stores and manages data.
+
+Networks|What does LAN stand for?|Local Area Network|Large Access Network|Long Area Node|Local Access Number|LAN connects devices in a limited area.
+Networks|Which device connects different networks?|Router|Keyboard|Monitor|Printer|A router forwards data between networks.
+Networks|What does DNS translate?|Domain names to IP addresses|Images to text|Files to folders|Passwords to usernames|DNS resolves domain names into IP addresses.
+Networks|Which protocol is used to send email?|SMTP|HTTP|FTP|DNS|SMTP is used to send email.
+Networks|What does HTTP stand for?|Hypertext Transfer Protocol|High Text Transfer Program|Hyperlink Transfer Process|Host Text Protocol|HTTP is used for web communication.
+Networks|Which device connects devices in a LAN?|Switch|Scanner|Speaker|Projector|A switch connects devices in a local network.
+Networks|What is the full form of IP?|Internet Protocol|Internal Program|Internet Process|Information Port|IP handles addressing and routing of packets.
+Networks|Which protocol is used for secure web browsing?|HTTPS|HTTP|FTP|SMTP|HTTPS secures web communication.
+Networks|What does Wi-Fi provide?|Wireless network access|Wired printing|Power supply|File compression|Wi-Fi allows wireless network connections.
+Networks|What is the unit of data transmission rate?|Bits per second|Metres|Kilograms|Volts|Network speed is commonly measured in bits per second.
+
+OS|What does OS stand for?|Operating System|Open Software|Output System|Online Service|An OS manages computer resources.
+OS|Which part manages processes?|Operating System|Monitor|Keyboard|Printer|The OS manages running processes.
+OS|Which memory is volatile?|RAM|ROM|DVD|Hard Disk|RAM loses its contents when power is off.
+OS|What is multitasking?|Running multiple tasks|Deleting files|Formatting disks|Printing documents|Multitasking allows several tasks to run.
+OS|Which scheduling algorithm uses time slices?|Round Robin|FCFS|FIFO only|Shortest Job First|Round Robin gives processes time slices.
+OS|What is a deadlock?|Processes waiting indefinitely|Fast processing|File deletion|Memory upgrade|Deadlock occurs when processes wait for resources.
+OS|Which software manages hardware resources?|Operating System|Web Browser|Text Editor|Presentation Software|The OS manages hardware and software resources.
+OS|What is booting?|Starting a computer|Closing a file|Deleting memory|Installing a printer|Booting starts the computer and loads the OS.
+OS|Which memory is non-volatile?|ROM|RAM|Cache only|Register only|ROM retains data without power.
+OS|What is a process?|A program in execution|A stored folder|A keyboard key|A network cable|A process is a program currently running.
+
+GK|What is the national bird of India?|Peacock|Parrot|Eagle|Swan|The Indian peacock is the national bird.
+GK|What is the capital of Telangana?|Hyderabad|Warangal|Karimnagar|Nizamabad|Hyderabad is the capital of Telangana.
+GK|Which planet is known as the Red Planet?|Mars|Venus|Jupiter|Saturn|Mars appears reddish due to iron oxide.
+GK|How many days are there in a leap year?|366|365|364|360|A leap year has 366 days.
+GK|Which is the largest mammal?|Blue Whale|Elephant|Giraffe|Shark|The blue whale is the largest mammal.
+GK|What is the national flower of India?|Lotus|Rose|Jasmine|Sunflower|Lotus is India's national flower.
+GK|Which is the smallest continent?|Australia|Europe|Asia|Africa|Australia is the smallest continent.
+GK|Who wrote India's national anthem?|Rabindranath Tagore|Bankim Chandra|Sarojini Naidu|Mahatma Gandhi|Tagore wrote Jana Gana Mana.
+GK|Which is the currency of Japan?|Yen|Dollar|Euro|Rupee|Japan uses the yen.
+GK|How many colours are in a rainbow?|7|5|6|8|A rainbow is commonly described as having seven colours.
+
+Mathematics|What is 15 plus 25?|40|35|45|50|15 plus 25 equals 40.
+Mathematics|What is 9 multiplied by 9?|81|72|90|99|9 times 9 equals 81.
+Mathematics|What is half of 100?|50|25|75|10|Half of 100 is 50.
+Mathematics|What is 20 percent of 100?|20|10|25|50|20 percent of 100 is 20.
+Mathematics|How many sides does a hexagon have?|6|5|7|8|A hexagon has six sides.
+Mathematics|What is the perimeter of a square with side 4 cm?|16 cm|8 cm|12 cm|20 cm|Perimeter is four times the side.
+Mathematics|What is 7 multiplied by 6?|42|36|48|49|7 times 6 equals 42.
+Mathematics|What is the value of 100 divided by 4?|25|20|40|50|100 divided by 4 equals 25.
+Mathematics|What is an angle of 90 degrees called?|Right angle|Acute angle|Obtuse angle|Straight angle|A 90 degree angle is a right angle.
+Mathematics|What is the smallest prime number?|2|1|3|5|Two is the smallest prime number.
+
+Physics|What is the SI unit of power?|Watt|Joule|Newton|Volt|Power is measured in watts.
+Physics|Which instrument measures temperature?|Thermometer|Ammeter|Barometer|Voltmeter|A thermometer measures temperature.
+Physics|What is the SI unit of electric current?|Ampere|Volt|Ohm|Watt|Current is measured in amperes.
+Physics|Which force pulls objects towards Earth?|Gravity|Friction|Magnetism|Tension|Gravity attracts objects towards Earth.
+Physics|What is the SI unit of frequency?|Hertz|Metre|Second|Joule|Frequency is measured in hertz.
+Physics|Which material is a good conductor of electricity?|Copper|Rubber|Plastic|Wood|Copper conducts electricity well.
+Physics|What is the speed of sound measured in?|Metres per second|Kilograms|Joules|Watts|Speed is measured in metres per second.
+Physics|Which mirror is used in vehicle rear-view mirrors?|Convex mirror|Plane mirror|Concave mirror|None|Convex mirrors provide a wider field of view.
+Physics|What is the SI unit of pressure?|Pascal|Newton|Joule|Ampere|Pressure is measured in pascals.
+Physics|Which energy is stored in a stretched spring?|Elastic potential energy|Sound energy|Light energy|Chemical energy|A stretched spring stores elastic potential energy.
+
+Chemistry|What is the chemical symbol of gold?|Au|Ag|Gd|Go|Au is the chemical symbol for gold.
+Chemistry|What is the chemical formula of carbon dioxide?|CO2|CO|C2O|CaO|Carbon dioxide contains one carbon and two oxygen atoms.
+Chemistry|Which gas do humans need for respiration?|Oxygen|Hydrogen|Helium|Neon|Oxygen is needed for cellular respiration.
+Chemistry|What is the symbol of sodium?|Na|So|S|Sd|Na is the symbol of sodium.
+Chemistry|Which substance is common salt?|Sodium chloride|Calcium carbonate|Sodium hydroxide|Hydrogen chloride|Common salt is sodium chloride.
+Chemistry|What is the pH of an acidic solution generally?|Below 7|Exactly 7|Above 7|Exactly 14|Acidic solutions have pH below 7.
+Chemistry|Which state has a fixed shape and volume?|Solid|Liquid|Gas|Plasma only|A solid has a fixed shape and volume.
+Chemistry|What is the chemical symbol of iron?|Fe|Ir|In|I|Fe is the symbol of iron.
+Chemistry|Which gas is most abundant in Earth's atmosphere?|Nitrogen|Oxygen|Carbon dioxide|Hydrogen|Nitrogen makes up most of the atmosphere.
+Chemistry|What is the process of liquid changing into gas called?|Evaporation|Freezing|Condensation|Melting|Evaporation changes a liquid into vapour.
+
+English|What is the opposite of ancient?|Modern|Old|Historic|Past|Modern is the opposite of ancient.
+English|What is the plural of mouse?|Mice|Mouses|Mousees|Mices|Mice is the plural form.
+English|Which word is an adjective?|Beautiful|Quickly|Run|Happiness|Beautiful describes a noun.
+English|What is the past tense of eat?|Ate|Eaten|Eating|Eats|Ate is the simple past tense.
+English|Which punctuation ends a question?|Question mark|Full stop|Comma|Colon|A question mark ends a direct question.
+English|What is the opposite of victory?|Defeat|Success|Win|Achievement|Defeat is the opposite of victory.
+English|Which word is a pronoun?|She|Book|Run|Blue|She is a pronoun.
+English|What is the comparative form of tall?|Taller|Tallest|More tall|Tallly|Taller is the comparative form.
+English|Which is the correct spelling?|Beautiful|Beautifull|Beutiful|Beautifal|Beautiful is the correct spelling.
+English|What is a group of words with a subject and verb called?|Clause|Letter|Syllable|Sound|A clause contains a subject and a verb.
+
+History|Who is known as the Father of the Nation in India?|Mahatma Gandhi|Jawaharlal Nehru|Sardar Patel|B R Ambedkar|Mahatma Gandhi is widely known by this title.
+History|When did India become a republic?|1950|1947|1942|1952|India became a republic on 26 January 1950.
+History|Who was the first President of India?|Rajendra Prasad|Jawaharlal Nehru|S Radhakrishnan|Zakir Husain|Rajendra Prasad was India's first President.
+History|Who led the Salt March?|Mahatma Gandhi|Subhas Chandra Bose|Bhagat Singh|Bal Gangadhar Tilak|Gandhi led the Salt March in 1930.
+History|Which ancient civilization developed near the Indus River?|Indus Valley Civilization|Roman Civilization|Greek Civilization|Mayan Civilization|The Indus Valley Civilization developed near the Indus River.
+History|Who was the founder of the Maurya Empire?|Chandragupta Maurya|Ashoka|Harsha|Akbar|Chandragupta Maurya founded the Maurya Empire.
+History|Who was the first woman Prime Minister of India?|Indira Gandhi|Sarojini Naidu|Pratibha Patil|Vijaya Lakshmi Pandit|Indira Gandhi became Prime Minister in 1966.
+History|In which year did the Quit India Movement begin?|1942|1930|1947|1920|The Quit India Movement began in 1942.
+History|Who wrote the book Discovery of India?|Jawaharlal Nehru|Mahatma Gandhi|Rabindranath Tagore|B R Ambedkar|Nehru wrote Discovery of India.
+History|Which emperor embraced Buddhism after the Kalinga War?|Ashoka|Akbar|Babur|Chandragupta II|Ashoka adopted Buddhism after the Kalinga War.
+
+Geography|Which is the largest ocean?|Pacific Ocean|Atlantic Ocean|Indian Ocean|Arctic Ocean|The Pacific is the largest ocean.
+Geography|What is the capital of Australia?|Canberra|Sydney|Melbourne|Perth|Canberra is Australia's capital.
+Geography|Which river is the longest in India?|Ganga|Yamuna|Godavari|Krishna|The Ganga is generally recognised as India's longest river.
+Geography|Which continent is known as the Dark Continent?|Africa|Asia|Europe|Australia|Africa was historically given this name.
+Geography|Which country is famous for the pyramids of Giza?|Egypt|India|China|Mexico|The pyramids of Giza are in Egypt.
+Geography|What is the imaginary line at zero degrees longitude?|Prime Meridian|Equator|Tropic of Cancer|Arctic Circle|The Prime Meridian is at zero degrees longitude.
+Geography|Which is the largest island in the world?|Greenland|Madagascar|Sri Lanka|Borneo|Greenland is the largest island.
+Geography|Which mountain range separates Europe and Asia in a traditional boundary?|Ural Mountains|Alps|Andes|Himalayas|The Ural Mountains form part of the traditional boundary.
+Geography|Which Indian state has the longest coastline?|Gujarat|Kerala|Goa|Odisha|Gujarat has India's longest state coastline.
+Geography|What is the capital of Telangana?|Hyderabad|Warangal|Nalgonda|Khammam|Hyderabad is the capital of Telangana.
+
+Biology|Which part of a plant absorbs water?|Roots|Leaves|Flowers|Fruit|Roots absorb water from the soil.
+Biology|Which organ controls the human body?|Brain|Heart|Lungs|Stomach|The brain controls and coordinates body activities.
+Biology|What is the green pigment in plants?|Chlorophyll|Melanin|Keratin|Haemoglobin|Chlorophyll helps plants absorb light.
+Biology|Which blood cells help fight infections?|White blood cells|Red blood cells|Platelets|Plasma only|White blood cells help defend the body.
+Biology|Which organ filters blood and produces urine?|Kidney|Heart|Lungs|Stomach|The kidneys filter blood.
+Biology|What is the study of plants called?|Botany|Zoology|Geology|Ecology only|Botany is the study of plants.
+Biology|What is the study of animals called?|Zoology|Botany|Astronomy|Chemistry|Zoology is the study of animals.
+Biology|Which vitamin is produced in skin with sunlight exposure?|Vitamin D|Vitamin C|Vitamin B12|Vitamin K|Sunlight helps the skin produce vitamin D.
+Biology|Which part of a cell contains genetic material?|Nucleus|Cell wall|Cytoplasm only|Membrane|The nucleus contains most of the cell's genetic material.
+Biology|What is the process by which plants make food?|Photosynthesis|Respiration|Digestion|Transpiration|Plants use light energy for photosynthesis.
+
+Current Affairs|Which organisation publishes the Human Development Report?|UNDP|WHO|WTO|UNICEF|The United Nations Development Programme publishes the report.
+Current Affairs|Which Indian mission studies the Sun?|Aditya-L1|Chandrayaan-3|Mangalyaan|INSAT-1|Aditya-L1 is India's solar observation mission.
+Current Affairs|Which country hosted the 2024 Summer Olympics?|France|India|Japan|Brazil|Paris in France hosted the 2024 Olympics.
+Current Affairs|Which country won the 2023 ICC Men's Cricket World Cup?|Australia|India|England|New Zealand|Australia won the 2023 tournament.
+Current Affairs|Which Indian city hosted the G20 Summit in 2023?|New Delhi|Mumbai|Hyderabad|Chennai|The 2023 G20 Leaders Summit was held in New Delhi.
+Current Affairs|Which Indian mission achieved a Moon landing in 2023?|Chandrayaan-3|Mangalyaan|Chandrayaan-1|Aditya-L1|Chandrayaan-3 landed on the Moon in August 2023.
+Current Affairs|Which country hosted COP29 in 2024?|Azerbaijan|India|Brazil|Japan|COP29 was held in Baku, Azerbaijan.
+Current Affairs|Which country won the 2024 ICC Men's T20 World Cup?|India|Australia|England|South Africa|India won the 2024 tournament.
+Current Affairs|Which organisation is responsible for global public health guidance?|World Health Organization|World Bank|WTO|UNESCO|WHO works on international public health.
+Current Affairs|Which city hosted the 2024 Summer Paralympics?|Paris|London|Tokyo|Rome|Paris hosted the 2024 Summer Paralympics.

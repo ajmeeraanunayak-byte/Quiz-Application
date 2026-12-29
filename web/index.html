@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz Application</title>
+<style>
+:root{color-scheme:light dark;--bg:#f1eff8;--card:#fff;--ink:#211a3d;--main:#4b2fa8}
+@media(prefers-color-scheme:dark){:root{--bg:#151124;--card:#221c39;--ink:#eeeafc;--main:#7357d6}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",sans-serif}
+header{background:var(--main);color:#fff;padding:20px;text-align:center}
+main{max-width:680px;margin:auto;padding:16px}
+form,fieldset,.box{background:var(--card);padding:16px;border:0;border-radius:8px;margin:0 0 16px}
+label{display:block;padding:6px 0}
+input[type=text],select,button{box-sizing:border-box;width:100%;padding:10px;margin-top:8px;font:inherit;border-radius:5px;border:1px solid #99a}
+button{background:var(--main);color:#fff;border:0;cursor:pointer}
+.bar{background:var(--main);color:#fff;padding:2px 8px;margin:4px 0;border-radius:4px;min-width:3em}
+.good{border-left:6px solid #2e9d5b}.bad{border-left:6px solid #d0463b}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><h1>Quiz Application</h1></header>
+<main>
+<p id="msg" role="status"></p>
+<form id="start"><input type="text" name="name" placeholder="Your name" required>
+<select name="subject" id="subject"></select><button>Start quiz</button></form>
+<form id="quiz" hidden></form>
+<div id="result" hidden>
+  <div class="box"><h2 id="score"></h2><p id="change"></p><h3>Your progress</h3><div id="bars"></div><button id="again">Take another quiz</button></div>
+  <div id="review"></div>
+</div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const el = (tag, props = {}) => Object.assign(document.createElement(tag), props);
+let session = "";
+async function call(action, data = {}) {
+  const res = await fetch("/api/" + action, {method: "POST", body: new URLSearchParams(data)});
+  const out = await res.json();
+  if (!res.ok) throw new Error(out.error);
+  return out;
+}
+const fail = e => $("msg").textContent = e.message;
+call("subjects").then(list => $("subject").append(...list.map(s => el("option", {textContent: s})))).catch(fail);
+$("start").onsubmit = async e => {
+  e.preventDefault();
+  try {
+    const out = await call("start", new FormData(e.target));
+    session = out.session;
+    $("quiz").replaceChildren(...out.questions.map((q, n) => {
+      const set = el("fieldset");
+      set.append(el("strong", {textContent: (n + 1) + ". " + q.text}));
+      q.options.forEach(o => {
+        const label = el("label");
+        label.append(el("input", {type: "radio", name: "q" + n, value: o, required: true}), " " + o);
+        set.append(label);
+      });
+      return set;
+    }), el("button", {textContent: "Submit answers"}));
+    $("start").hidden = true; $("quiz").hidden = false; $("msg").textContent = "";
+  } catch (err) { fail(err); }
+};
+$("quiz").onsubmit = async e => {
+  e.preventDefault();
+  try {
+    const r = await call("submit", {...Object.fromEntries(new FormData(e.target)), session});
+    $("score").textContent = "Marks: " + r.score + " / " + r.total + " (" + r.percent + "%)";
+    $("change").textContent = r.change + ". Best: " + r.best + "%";
+    $("bars").replaceChildren(...r.history.map((p, i) => {
+      const bar = el("div", {className: "bar", textContent: "#" + (i + 1) + ": " + p + "%"});
+      bar.style.width = p + "%";
+      return bar;
+    }));
+    $("review").replaceChildren(...r.review.map(a => {
+      const box = el("div", {className: "box " + (a.ok ? "good" : "bad")});
+      box.append(el("strong", {textContent: a.question}),
+        el("div", {textContent: (a.ok ? "Correct. " : "Wrong. ") + "Your answer: " + a.yours}),
+        el("div", {textContent: "Correct answer: " + a.correct}),
+        el("div", {textContent: "Explanation: " + a.explanation}));
+      return box;
+    }));
+    $("quiz").hidden = true; $("result").hidden = false; scrollTo(0, 0);
+  } catch (err) { fail(err); }
+};
+$("again").onclick = () => { $("result").hidden = true; $("start").hidden = false; };
+</script>
+</body>
+</html>
