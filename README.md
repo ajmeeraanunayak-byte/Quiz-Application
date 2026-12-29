@@ -1,23 +1,68 @@
 # Quiz Application (Java Collections Framework)
 
+# Quiz Application
+
+## About the Project
+Quiz Application is a simple interactive quiz system developed using Java. It allows users to select different subjects and answer multiple-choice questions.
+
+## Subjects Available
+The application includes 14 subjects:
+
+1. Java
+2. Python
+3. DBMS
+4. Computer Networks
+5. Operating Systems
+6. General Knowledge
+7. Mathematics
+8. Physics
+9. Chemistry
+10. English
+11. History
+12. Geography
+13. Biology
+14. Current Affairs
+
 ## Features
-- Subjects: Java, Python, DBMS, Networks, OS, GK, Maths, Aptitude
-- No repeated questions per name and subject
-- Marks, correct answers and explanations after submitting
-- Improvement over previous attempts
+- 14 different subjects.
+- Multiple-choice questions.
+- Four options for each question.
+- Correct answers and explanations.
+- Easy-to-use interface.
+- Questions stored in a text file.
 
-## Run (JDK 11 or newer)
-    javac -d out src/*.java
-    java -cp out Main
-Run from this folder, then open http://localhost:8080.
+## Technologies Used
+- Java
+- HTML
+- CSS
+- Java Collections Framework
 
-## Collections
-Map/LinkedHashMap (question bank), HashSet (asked questions), HashMap (sessions, history),
-ArrayList (questions, scores), Collections.shuffle and Collections.max.
+## Project Structure
+- `src/` – Java source files.
+- `web/` – Web interface.
+- `questions.txt` – Quiz questions and answers.
+- `README.md` – Project documentation.
 
-## Files
-`src/` Java backend and interface, `web/` frontend, `questions.txt` question bank, `progress.tsv` saved progress.
+## How to Run
 
-## Notes
-Users are identified by name only (no password). Maths and Aptitude questions are generated.
-To add questions, follow the format on the first line of `questions.txt`.
+1. Install Java JDK.
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Compile the Java files:
+
+```powershell
+javac -d out (Get-ChildItem .\src -Filter *.java | ForEach-Object FullName)
+```
+
+5. Run the application:
+
+```powershell
+java -cp out Main
+```
+
+6. Open your browser and visit:
+
+`http://localhost:8080`
+
+## Conclusion
+The Quiz Application provides an interactive platform for practicing multiple-choice questions across different subjects. It helps users improve their knowledge through quizzes.
